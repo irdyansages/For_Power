@@ -27,6 +27,11 @@ test:1.18:
   variables:
     WESNOTH_VERSION: "1.18"
 
+test:1.20:
+  <<: *test_job
+  variables:
+    WESNOTH_VERSION: "1.20"
+
 publish:1.18:
   <<: *publish_job
   variables:
