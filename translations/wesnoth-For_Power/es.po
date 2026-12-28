@@ -1460,7 +1460,7 @@ msgstr "Clare es mi nombre."
 #. [message]: speaker=Tinry
 #: For_Power/chapter1/scenarios/06_On_The_Road.cfg:211
 msgid ""
-"I'm Tinry. Tell me - what are you doing ‘round here? It’s a dangerous place, "
+"I'm Tinry. Tell me - what are you doing ‘round here? It’s a dangerus place, "
 "you know?"
 msgstr "Soy Tinry. Dime - ¿qué haces por aquí? Es un lugar peligroso, sabes."
 
@@ -1504,7 +1504,7 @@ msgstr "¡De acuerdo entonces! Preparen sus mochilas, todos, ¡nos vamos!"
 #: For_Power/chapter1/scenarios/06_On_The_Road.cfg:235
 msgid ""
 "Well, even though she's going to travel with us she seems to not like it at "
-"all. I'd like to know what is on her mind. Hm, maybe I should less think "
+"all. I'd like to know what is on her mind. Hm, mebbe I should less think "
 "about it and more enjoy her presence. Who knows how long for she'll be "
 "around here."
 msgstr ""
@@ -1581,7 +1581,7 @@ msgstr "Bien."
 #: For_Power/chapter1/scenarios/07_Seeking_The_Mage.cfg:150
 msgid ""
 "I heard there’s some Orcs that lurk about ‘round here. But if we stick to "
-"the road they probably won’t bother us."
+"the road they probly won’t bother us."
 msgstr ""
 "Escuché que hay algunos orcos acechando por aquí. Pero si nos mantenemos en "
 "el camino probablemente no nos molesten."
@@ -9031,7 +9031,7 @@ msgstr ""
 #. [message]: speaker=Tinry
 #: For_Power/chapter2/scenarios/13b_The_Underground.cfg:216
 msgid ""
-"As far as I remember this place is very dangerous. I don't know who dwells "
+"As far as I remember this place is very dangerus. I don't know who dwells "
 "here but they aren't good at all."
 msgstr ""
 "Por lo que recuerdo, este lugar es muy peligroso. No sé quién vive aquí, "
